@@ -1,0 +1,66 @@
+.shop {
+  --ink:#193345; --muted:#627786; --line:#dce6e9; --teal:#00796c;
+  min-height:100vh; background:#f3f6f8; color:var(--ink); font-size:14px;
+  display:grid; grid-template-columns:202px minmax(0,1fr); font-variant-numeric:tabular-nums
+}
+.shop aside {background:#122e3e;color:#dcecf4;position:sticky;top:0;height:100vh;overflow:auto;padding:18px 12px}
+.shop .brand {color:white;font-size:17px;font-weight:650;padding:0 8px 12px}
+.shop .brand span {display:inline-block;padding:6px 7px;border-radius:8px;background:#27c2a8;color:#0e3140;font-size:14px;margin-right:4px}
+.shop nav small {display:block;color:#88a8ba;padding:12px 14px 4px;font-size:12px}
+.shop nav button {display:block;background:none;color:inherit;border:none;width:100%;text-align:left;margin:1px 0}
+.shop nav button.active,.shop nav button:hover {color:white;background:#245064}
+.shop nav button.active {box-shadow:inset 3px 0 #41d1b8}
+.shop nav em {float:right;font-style:normal;background:#ffd0a3;color:#803916;padding:0 7px;border-radius:12px}
+.shop header,.shop .bar {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.shop header {background:white;border-bottom:1px solid var(--line);padding:16px 26px}
+.shop h2,.shop h3 {font-weight:650;color:var(--ink);margin:0}
+.shop h3 {font-size:16px}
+.shop .panel>h3 {margin-bottom:16px}
+.shop .workspace {padding:24px;max-width:1750px;margin:auto}
+.shop .panel,.shop .tiles>div {background:white;border:1px solid var(--line);padding:20px;border-radius:10px;margin-bottom:18px;min-width:0}
+.shop .bar {margin-bottom:14px}
+.shop .bar:last-child {margin-bottom:0}
+.shop .summary {margin-top:20px}
+.shop .grow {flex:1;min-width:130px}
+.shop button,.shop input:not([type=checkbox]),.shop textarea,.shop select,.shop-form input:not([type=checkbox]) {
+  border:1px solid #cfdce1;background:white;border-radius:6px;padding:6px 10px;min-height:34px;max-width:100%;color:#173b50;outline-color:#008674
+}
+.shop button {cursor:pointer;white-space:nowrap}
+.shop button:hover {background:#eef7f5;border-color:#8acac3}
+.shop button.primary {background:#00796c;color:white;border-color:#00796c}
+.shop button.primary:hover {background:#005e54}
+.shop button:disabled {opacity:.45;cursor:not-allowed}
+.shop select {max-width:350px}
+.shop input[type=number] {width:108px}
+.shop input[type=checkbox] {accent-color:#00796c}
+.shop .hint {margin:14px 0 0;color:var(--muted)}
+.shop .warn,.shop .danger {color:#ac440e;font-weight:600}
+.shop .error {padding:14px;background:#fff2eb;color:#903910;margin-bottom:16px;border-radius:8px}
+.shop .tiles,.shop .split {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.shop .tiles>div {color:var(--muted);border-top:3px solid #77b9ac}
+.shop .tiles b {color:var(--ink);font-size:clamp(18px,1.65vw,28px);margin:7px 0;display:block;overflow-wrap:anywhere}
+.shop .split {grid-template-columns:repeat(2,minmax(0,1fr))}
+.shop .scroll {overflow:auto;max-height:62vh}
+.shop table {width:100%;border-collapse:separate;border-spacing:0;text-align:left}
+.shop th,.shop td {border-bottom:1px solid #e7edf0;padding:11px 10px;vertical-align:middle}
+.shop th {white-space:nowrap;color:#526977;font-weight:550;background:#f2f6f8;position:sticky;top:0;z-index:1}
+.shop td {min-width:58px;overflow-wrap:anywhere}
+.shop td input {min-width:90px;width:130px}
+.shop td button {font-size:13px;padding:4px 8px;min-height:28px;color:var(--teal)}
+.shop tr:hover td,.shop td.sub {background:#f5faf9}
+.shop .trend {height:142px;display:flex;gap:6px;align-items:end}
+.shop .trend div {text-align:center;flex:1;color:var(--muted)}
+.shop .trend i {display:block;background:#279987;border-radius:4px 4px 0 0;margin-bottom:5px}
+.shop .trend i.negative {background:#cd634c}
+.shop .count-row {padding:14px 0;border-top:1px solid var(--line)}
+.shop textarea {width:100%}
+.shop-form {display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.shop-form input:not([type=checkbox]) {display:block;width:100%;margin-top:4px}
+@media(max-width:1150px){.shop .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.shop .split{display:block}.shop .workspace{padding:14px}.shop{grid-template-columns:170px minmax(0,1fr)}}
+@media print {
+  .shop aside,.shop header,.shop .workspace>div>.panel:not(.receipt),.shop button,.shop .private,.shop .error {display:none!important}
+  .shop,.shop main,.shop .scroll,.shop .workspace,.shop .receipt {display:block!important;background:white!important;overflow:visible!important;max-height:none!important;padding:0!important;border:none!important}
+  .shop th{position:static}
+  .shop input {border:none!important}
+  .shop tr {break-inside:avoid}
+}

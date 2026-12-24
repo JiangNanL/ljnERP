@@ -1,0 +1,14 @@
+## ide
+**/.idea
+*.iml
+
+## backend
+**/target
+**/logs
+
+## front
+**/*.lock
+## runtime logs and local dependency files
+**/npm-*.log
+logs.home_IS_UNDEFINED/
+/package-lock.json
